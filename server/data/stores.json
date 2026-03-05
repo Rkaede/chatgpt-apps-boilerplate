@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "name": "Z Coffee Shibuya",
+    "address": "1-2-3 Shibuya, Shibuya-ku, Tokyo",
+    "review": 4.5,
+    "image": "https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=400&h=300&fit=crop",
+    "description": "A cozy corner café in the heart of Shibuya, known for its single-origin pour-over and house-made pastries. The minimalist interior features warm wood tones and large windows perfect for people-watching."
+  },
+  {
+    "id": "2",
+    "name": "Z Coffee Shinjuku",
+    "address": "4-5-6 Shinjuku, Shinjuku-ku, Tokyo",
+    "review": 4.2,
+    "image": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=400&h=300&fit=crop",
+    "description": "Located steps from the station, this flagship location offers an extensive espresso menu alongside seasonal specialty drinks. Features a rooftop terrace with city views."
+  },
+  {
+    "id": "3",
+    "name": "Z Coffee Omotesando",
+    "address": "7-8-9 Jingumae, Shibuya-ku, Tokyo",
+    "review": 4.8,
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400&h=300&fit=crop",
+    "description": "Our most elegant location set along the tree-lined Omotesando avenue. Specializes in rare micro-lot coffees and artisanal desserts. The modern Japanese interior is a destination in itself."
+  },
+  {
+    "id": "4",
+    "name": "Z Coffee Yokohama",
+    "address": "10-11 Minato Mirai, Nishi-ku, Yokohama",
+    "review": 4.3,
+    "image": "https://images.unsplash.com/photo-1453614512568-c4024d13c247?w=400&h=300&fit=crop",
+    "description": "Overlooking the harbor, this waterfront café pairs specialty coffee with locally sourced baked goods. The open-plan space hosts regular cupping events and latte art workshops."
+  },
+  {
+    "id": "5",
+    "name": "Z Coffee Ikebukuro",
+    "address": "12-13 Higashi-Ikebukuro, Toshima-ku, Tokyo",
+    "review": 4.0,
+    "image": "https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=400&h=300&fit=crop",
+    "description": "A quiet retreat from the bustling east side of Ikebukuro. Known for its cold brew flights and comfortable reading nooks. The perfect spot to unwind with a book and great coffee."
+  },
+  {
+    "id": "6",
+    "name": "Z Coffee Osaka Umeda",
+    "address": "1-1 Umeda, Kita-ku, Osaka",
+    "review": 4.6,
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=400&h=300&fit=crop",
+    "description": "Our first Osaka location, bringing Z Coffee's signature blends to the Kansai region. Features a dedicated brew bar and an extensive selection of coffee beans for home brewing enthusiasts."
+  }
+]
